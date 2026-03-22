@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gushwork — Web Developer Assignment</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       STICKY HEADER (appears after first fold)
+  ══════════════════════════════════════════ -->
+  <header class="sticky-header" id="stickyHeader">
+    <div class="sticky-header__inner">
+      <a href="#" class="logo sticky-logo">Gushwork<span>.</span></a>
+      <nav class="sticky-nav">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn--sm">Get Started</a>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════
+       HERO / NAVIGATION BAR (first fold)
+  ══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <nav class="hero-nav">
+      <a href="#" class="logo">Gushwork<span>.</span></a>
+      <ul class="hero-nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn">Get Started</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile nav drawer -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#about" class="mobile-nav__link">About</a>
+      <a href="#services" class="mobile-nav__link">Services</a>
+      <a href="#work" class="mobile-nav__link">Work</a>
+      <a href="#contact" class="mobile-nav__link">Contact</a>
+    </div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow">Talent. Redefined.</p>
+      <h1 class="hero__title">
+        We connect<br/>
+        <em>world-class</em><br/>
+        talent with vision.
+      </h1>
+      <p class="hero__subtitle">
+        Gushwork helps innovative companies find and work with exceptional
+        remote professionals — fast, seamlessly, and at scale.
+      </p>
+      <div class="hero__actions">
+        <a href="#work" class="btn btn--dark">Explore Our Work</a>
+        <a href="#about" class="btn btn--ghost">Learn More ↓</a>
+      </div>
+    </div>
+
+    <!-- Decorative floating shapes -->
+    <div class="hero__blob hero__blob--1"></div>
+    <div class="hero__blob hero__blob--2"></div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       ABOUT SECTION
+  ══════════════════════════════════════════ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__text">
+          <span class="section-tag">About Us</span>
+          <h2 class="section-title">Built to bridge<br/><em>gaps that matter.</em></h2>
+          <p>
+            At Gushwork, we believe great work happens when the right people
+            connect. We've built a platform that shortens the distance between
+            talent and opportunity — without sacrificing quality or speed.
+          </p>
+          <p>
+            Our curated network spans designers, developers, strategists, and
+            marketers who are ready to hit the ground running.
+          </p>
+          <a href="#contact" class="btn btn--dark">Work With Us</a>
+        </div>
+        <div class="about__stats">
+          <div class="stat-card">
+            <span class="stat-card__num">500<sup>+</sup></span>
+            <span class="stat-card__label">Verified Professionals</span>
+          </div>
+          <div class="stat-card stat-card--accent">
+            <span class="stat-card__num">98<sup>%</sup></span>
+            <span class="stat-card__label">Client Satisfaction</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__num">3x</span>
+            <span class="stat-card__label">Faster Hiring</span>
+          </div>
+          <div class="stat-card stat-card--dark">
+            <span class="stat-card__num">40<sup>+</sup></span>
+            <span class="stat-card__label">Countries Reached</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SERVICES SECTION
+  ══════════════════════════════════════════ -->
+  <section class="services section" id="services">
+    <div class="container">
+      <span class="section-tag">Services</span>
+      <h2 class="section-title">What we <em>do best.</em></h2>
+      <div class="services__grid">
+        <div class="service-card">
+          <div class="service-card__icon">✦</div>
+          <h3>Talent Sourcing</h3>
+          <p>We identify top-tier candidates aligned with your culture, tech stack, and timelines.</p>
+        </div>
+        <div class="service-card service-card--filled">
+          <div class="service-card__icon">⬡</div>
+          <h3>Embedded Teams</h3>
+          <p>Build dedicated remote squads that integrate seamlessly into your workflow.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">◈</div>
+          <h3>Contract Staffing</h3>
+          <p>Flexible engagements from short sprints to long-term projects — on your terms.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">▲</div>
+          <h3>Skill Assessment</h3>
+          <p>Rigorous vetting with real-world tests so you only meet candidates who truly qualify.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       IMAGE CAROUSEL WITH ZOOM
+  ══════════════════════════════════════════ -->
+  <section class="carousel-section section" id="work">
+    <div class="container">
+      <span class="section-tag">Our Work</span>
+      <h2 class="section-title">Projects that <em>speak louder.</em></h2>
+      <p class="section-desc">
+        A glimpse into the kind of work our talent network delivers.
+        Hover over any image to zoom in.
+      </p>
+    </div>
+
+    <!-- Carousel track -->
+    <div class="carousel" id="carousel">
+      <div class="carousel__track" id="carouselTrack">
+
+        <div class="carousel__item">
+          <div class="carousel__img-wrap">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&q=80" alt="Development project" loading="lazy" />
+            <div class="carousel__zoom">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&q=90" alt="Development project zoomed" />
+            </div>
+          </div>
+          <div class="carousel__caption">
+            <span>Development</span>
+            <h4>E-Commerce Platform</h4>
+          </div>
+        </div>
+
+        <div class="carousel__item">
+          <div class="carousel__img-wrap">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80" alt="Design project" loading="lazy" />
+            <div class="carousel__zoom">
+              <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=900&q=90" alt="Design project zoomed" />
+            </div>
+          </div>
+          <div class="carousel__caption">
+            <span>UI / UX</span>
+            <h4>SaaS Dashboard Redesign</h4>
+          </div>
+        </div>
+
+        <div class="carousel__item">
+          <div class="carousel__img-wrap">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="Analytics project" loading="lazy" />
+            <div class="carousel__zoom">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=90" alt="Analytics project zoomed" />
+            </div>
+          </div>
+          <div class="carousel__caption">
+            <span>Analytics</span>
+            <h4>Data Reporting Suite</h4>
+          </div>
+        </div>
+
+        <div class="carousel__item">
+          <div class="carousel__img-wrap">
+            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=80" alt="Strategy project" loading="lazy" />
+            <div class="carousel__zoom">
+              <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=900&q=90" alt="Strategy project zoomed" />
+            </div>
+          </div>
+          <div class="carousel__caption">
+            <span>Strategy</span>
+            <h4>Go-To-Market Planning</h4>
+          </div>
+        </div>
+
+        <div class="carousel__item">
+          <div class="carousel__img-wrap">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&q=80" alt="Team project" loading="lazy" />
+            <div class="carousel__zoom">
+              <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=900&q=90" alt="Team project zoomed" />
+            </div>
+          </div>
+          <div class="carousel__caption">
+            <span>Collaboration</span>
+            <h4>Remote Team Buildout</h4>
+          </div>
+        </div>
+
+        <div class="carousel__item">
+          <div class="carousel__img-wrap">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80" alt="Marketing project" loading="lazy" />
+            <div class="carousel__zoom">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&q=90" alt="Marketing project zoomed" />
+            </div>
+          </div>
+          <div class="carousel__caption">
+            <span>Marketing</span>
+            <h4>Brand Growth Campaign</h4>
+          </div>
+        </div>
+
+      </div><!-- /carousel__track -->
+
+      <!-- Controls -->
+      <button class="carousel__btn carousel__btn--prev" id="prevBtn" aria-label="Previous slide">&#8592;</button>
+      <button class="carousel__btn carousel__btn--next" id="nextBtn" aria-label="Next slide">&#8594;</button>
+    </div><!-- /carousel -->
+
+    <!-- Dots -->
+    <div class="carousel__dots" id="carouselDots"></div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       CONTACT / CTA SECTION
+  ══════════════════════════════════════════ -->
+  <section class="cta section" id="contact">
+    <div class="container">
+      <div class="cta__inner">
+        <span class="section-tag section-tag--light">Get In Touch</span>
+        <h2 class="cta__title">Ready to build<br/><em>something great?</em></h2>
+        <p>Tell us what you need — we'll find the right people to make it happen.</p>
+        <a href="mailto:hello@gushwork.com" class="btn btn--white">hello@gushwork.com</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#" class="logo logo--light">Gushwork<span>.</span></a>
+      <p class="footer__copy">&copy; 2024 Gushwork. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
